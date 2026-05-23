@@ -1,73 +1,123 @@
 <div align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
-  <h1>Hey there, I'm Naveenkanaparthi-git!</h1>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00D4FF&center=true&vCenter=true&width=500&lines=Software+Developer;Tech+Content+Creator;Open+Source+Enthusiast;Always+Learning+%26+Building" alt="Typing SVG" />
-</div>
-
----
 
 <!-- SECTION G: VISITOR COUNTER -->
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=naveenkanaparthi-git&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=naveenkanaparthi-git&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+
+<!-- SECTION A: ANIMATED HEADER -->
+<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
+
+# Hi, I'm Naveen Kanaparthi
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Data+Engineer+%7C+GCP+%C2%B7+BigQuery+%C2%B7+Airflow;Building+scalable+data+pipelines+on+the+cloud;Turning+raw+data+into+production-grade+insights;Pipeline+Architect.+Cloud+Native.+Data+Obsessed." alt="Typing SVG" />
+
 </div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a passionate software developer who loves building cool things, sharing knowledge, and growing with the tech community. Whether it's writing clean code, exploring new frameworks, or creating content that helps others level up — I'm all in. 🚀
+Data Engineer with **3+ years** of hands-on experience building end-to-end pipelines on Google Cloud Platform. Currently deployed at **Qualcomm** on the Digital Footprint platform; previously at **Apple** on the Ad Platforms team. Passionate about clean data architecture, ML infrastructure, and making data actually usable at scale.
 
-- 🔭 Currently working on awesome open-source projects and data engineering pipelines
-- 🎥 Creating tech content on **YouTube** to help developers grow
-- ✍️ Writing in-depth articles on **Medium** about software, data, and career
-- 📸 Sharing daily tech tips and behind-the-scenes on **Instagram**
-- 🌱 Always exploring new technologies and sharpening my skills
-- ⚡ Fun fact: I debug better with a coffee in hand ☕
-- 💬 Ask me about Python, Data Engineering, and Cloud Architecture
-- 🎯 Goal: Make technology accessible and fun for everyone
+- 🔧 Built **11+ production pipelines** from scratch using Airflow + BigQuery
+- ☁️ GCP-native — Cloud Composer, Dataflow, GCS are my home turf
+- 📊 Turned messy data into Tableau dashboards people actually use
+- 🤖 Exploring the intersection of data engineering and ML/AI infrastructure
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 🎨 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### ⚙️ Backend
+### 🐍 Languages & Query
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Scala](https://img.shields.io/badge/Scala-DC322F?style=for-the-badge&logo=scala&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
-### 🔧 Tools & Cloud
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
+### ☁️ Cloud Platforms
+![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+
+### 🏛️ Data Warehouses & Lakehouses
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+![Redshift](https://img.shields.io/badge/Amazon%20Redshift-8C4FFF?style=for-the-badge&logo=amazon-redshift&logoColor=white)
+![Azure Synapse](https://img.shields.io/badge/Azure%20Synapse-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+
+### 🗄️ Data Lakes & Storage
+![GCS](https://img.shields.io/badge/Google%20Cloud%20Storage-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazon-s3&logoColor=white)
+![ADLS](https://img.shields.io/badge/Azure%20Data%20Lake-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta%20Lake-003366?style=for-the-badge&logo=databricks&logoColor=white)
+
+### ⚙️ Orchestration & Workflow
+![Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white)
+![Cloud Composer](https://img.shields.io/badge/Cloud%20Composer-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Prefect](https://img.shields.io/badge/Prefect-024DFD?style=for-the-badge&logo=prefect&logoColor=white)
+![Oozie](https://img.shields.io/badge/Apache%20Oozie-E25A1C?style=for-the-badge&logo=apache&logoColor=white)
+
+### 🚀 Batch & Stream Processing
+![Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white)
+![Dataflow](https://img.shields.io/badge/Google%20Dataflow-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
+![Flink](https://img.shields.io/badge/Apache%20Flink-E6526F?style=for-the-badge&logo=apache-flink&logoColor=white)
+![Pub/Sub](https://img.shields.io/badge/Google%20Pub%2FSub-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Beam](https://img.shields.io/badge/Apache%20Beam-006CB4?style=for-the-badge&logo=apache&logoColor=white)
+
+### 🔄 Data Transformation & Modeling
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+![Hive](https://img.shields.io/badge/Apache%20Hive-FDEE21?style=for-the-badge&logo=apache-hive&logoColor=black)
+![Pig](https://img.shields.io/badge/Apache%20Pig-E25A1C?style=for-the-badge&logo=apache&logoColor=white)
+
+### 🗃️ Databases & Graph
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![BigTable](https://img.shields.io/badge/Cloud%20BigTable-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
+### 📊 Data Visualization & BI
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Looker](https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Data Studio](https://img.shields.io/badge/Google%20Data%20Studio-4285F4?style=for-the-badge&logo=google&logoColor=white)
+
+### 🤖 ML & AI Infrastructure
+![Vertex AI](https://img.shields.io/badge/Vertex%20AI-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+### 🔧 DevOps & Infrastructure
+![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-0A0A0A?style=for-the-badge&logo=jenkins&logoColor=white)
+
+### 🛡️ Data Quality & Governance
+![Great Expectations](https://img.shields.io/badge/Great%20Expectations-FF6B35?style=for-the-badge&logo=python&logoColor=white)
+![Apache Atlas](https://img.shields.io/badge/Apache%20Atlas-E25A1C?style=for-the-badge&logo=apache&logoColor=white)
+![dbt Tests](https://img.shields.io/badge/dbt%20Tests-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+![Data Catalog](https://img.shields.io/badge/Data%20Catalog-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 
 ---
 
-## 📱 Social Media & Content
+## 🏅 Certifications
 
-<div align="center">
-
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@naveenkanaparthi-git)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@naveenkanaparthi-git)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/naveenkanaparthi-git)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/naveenkanaparthi-git)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://naveenkanaparthi-git.dev)
-
-</div>
+![Databricks](https://img.shields.io/badge/Databricks%20Certified%20Data%20Engineer-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![AZ-900](https://img.shields.io/badge/Microsoft%20Azure%20Fundamentals%20AZ--900-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
+![GenAI](https://img.shields.io/badge/Generative%20AI%20(Anthropic%20%2F%20Google)-4285F4?style=flat-square&logo=google&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j%20GDS%20Certified-008CC1?style=flat-square&logo=neo4j&logoColor=white)
+![Qualcomm AI](https://img.shields.io/badge/Qualcomm%20AI%20Certified-3253DC?style=flat-square&logo=qualcomm&logoColor=white)
 
 ---
 
@@ -92,25 +142,21 @@ I'm a passionate software developer who loves building cool things, sharing know
 
 ---
 
-## 🤝 Let's Connect!
+## 🤝 Let's Connect
 
 <div align="center">
 
-I love connecting with developers, creators, and curious minds. Reach out — let's build something great together!
-
-[![YouTube](https://img.shields.io/badge/Subscribe-YouTube-FF0000?style=social&logo=youtube)](https://youtube.com/@naveenkanaparthi-git)
-[![Medium](https://img.shields.io/badge/Follow-Medium-12100E?style=social&logo=medium)](https://medium.com/@naveenkanaparthi-git)
-[![Instagram](https://img.shields.io/badge/Follow-Instagram-E4405F?style=social&logo=instagram)](https://instagram.com/naveenkanaparthi-git)
-[![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0077B5?style=social&logo=linkedin)](https://linkedin.com/in/naveenkanaparthi-git)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Naveen%20Kanaparthi-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naveenkanaparthi/)
+[![GitHub](https://img.shields.io/badge/GitHub-naveenkanaparthi--git-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/naveenkanaparthi-git)
 
 <br/>
 
-*"Code is not just syntax — it's how we shape the future."* 🌟
+*Open to **Data Engineering**, **ML Platform**, and **Analytics Engineering** roles. Always up for a good pipeline design discussion.* 🚀
 
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
 </div>
