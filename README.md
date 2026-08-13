@@ -8,7 +8,7 @@
 
 # Hi, I'm Naveen Kanaparthi
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Data+Engineer+%7C+GCP+%C2%B7+BigQuery+%C2%B7+Airflow;Building+scalable+data+pipelines+on+the+cloud;Turning+raw+data+into+production-grade+insights;Pipeline+Architect.+Cloud+Native.+Data+Obsessed." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=760&lines=Senior+Data+%26+AI+Engineer+%7C+GCP+%C2%B7+AWS+%C2%B7+Azure;Building+scalable+data+platforms+%26+ML%2FAI+infrastructure;Real-time+streaming%2C+lakehouses%2C+and+GenAI%2FRAG+systems;From+raw+data+to+production-grade+insights." alt="Typing SVG" />
 
 </div>
 
@@ -16,12 +16,12 @@
 
 ## 👨‍💻 About Me
 
-Data Engineer with **3+ years** of hands-on experience building end-to-end pipelines on Google Cloud Platform. Currently deployed at **Qualcomm** on the Digital Footprint platform; previously at **Apple** on the Ad Platforms team. Passionate about clean data architecture, ML infrastructure, and making data actually usable at scale.
+Data & AI Engineer with **5+ years** of experience designing and operating cloud data platforms, automated data-quality systems, and production ML/AI infrastructure across enterprise and financial environments — currently at **Qualcomm** (via TCS), with prior work at **Apple**, **JPMorgan Chase**, and **Intel**. Passionate about clean data architecture, reliable pipelines, and bringing GenAI into data engineering where it creates real leverage.
 
-- 🔧 Built **11+ production pipelines** from scratch using Airflow + BigQuery
-- ☁️ GCP-native — Cloud Composer, Dataflow, GCS are my home turf
-- 📊 Turned messy data into Tableau dashboards people actually use
-- 🤖 Exploring the intersection of data engineering and ML/AI infrastructure
+- ☁️ Cloud-native across **GCP, AWS & Azure** — BigQuery, Databricks, Snowflake, Delta Lake
+- 🔧 Reliable **batch & streaming** pipelines with Airflow, dbt, Spark & Kafka
+- 🛡️ **Data quality & governance** — Great Expectations, schema enforcement, lineage
+- 🤖 **GenAI for data** — RAG pipelines, LLM-assisted data quality, model serving (FastAPI / MLflow)
 
 ---
 
@@ -113,11 +113,11 @@ Data Engineer with **3+ years** of hands-on experience building end-to-end pipel
 
 ## 🏅 Certifications
 
-![Databricks](https://img.shields.io/badge/Databricks%20Certified%20Data%20Engineer-FF3621?style=flat-square&logo=databricks&logoColor=white)
-![AZ-900](https://img.shields.io/badge/Microsoft%20Azure%20Fundamentals%20AZ--900-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-![GenAI](https://img.shields.io/badge/Generative%20AI%20(Anthropic%20%2F%20Google)-4285F4?style=flat-square&logo=google&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j%20GDS%20Certified-008CC1?style=flat-square&logo=neo4j&logoColor=white)
-![Qualcomm AI](https://img.shields.io/badge/Qualcomm%20AI%20Certified-3253DC?style=flat-square&logo=qualcomm&logoColor=white)
+![Azure AI Engineer](https://img.shields.io/badge/Microsoft%20Certified%3A%20Azure%20AI%20Engineer%20Associate-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
+![Databricks Platform Architect](https://img.shields.io/badge/Databricks%20Azure%20Platform%20Architect-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Databricks Fundamentals](https://img.shields.io/badge/Databricks%20Fundamentals-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![AI Agent Fundamentals](https://img.shields.io/badge/AI%20Agent%20Fundamentals%20(Databricks)-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Python](https://img.shields.io/badge/Python%20Essential%20Training-3776AB?style=flat-square&logo=python&logoColor=white)
 
 ---
 
